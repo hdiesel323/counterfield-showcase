@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="t">
+<title id="t">Counterfield — Can the evidence support the claim?</title>
+<defs>
+ <radialGradient id="glow"><stop stop-color="#f9b555" stop-opacity=".15"/><stop offset="1" stop-color="#f9b555" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8da9ce" opacity=".26"/></pattern>
+</defs>
+<rect width="1120" height="300" rx="18" fill="#0c1420"/>
+<circle cx="900" cy="150" r="300" fill="url(#glow)"/>
+<path d="M625 0H1120V300H625Z" fill="url(#grid)"/>
+<g font-family="monospace" font-size="15" font-weight="bold" fill="#f9b555" letter-spacing="2">
+<text x="52" y="58">HD / 01    ·    DECISION RESEARCH</text>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="48" y="147" fill="#f4f8ff" font-weight="bold" font-size="68">Counterfield</text>
+<text x="52" y="197" fill="#c3d0e1" font-size="26">Can the evidence support the claim?</text>
+</g>
+<g fill="#f9b555"><rect x="52" y="246" width="44" height="4"/><rect x="102" y="246" width="12" height="4" opacity=".65"/><rect x="120" y="246" width="6" height="4" opacity=".4"/></g>
+<g stroke="#f9b555" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M702 150 C795 150 826 40 1018 40" opacity="0.29"/><circle cx="1018" cy="40" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 62 1018 62" opacity="0.29"/><circle cx="1018" cy="62" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 84 1018 84" opacity="1"/><circle cx="1018" cy="84" r="6" fill="#f9b555" /><path d="M702 150 C795 150 826 106 1018 106" opacity="0.29"/><circle cx="1018" cy="106" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 128 1018 128" opacity="0.29"/><circle cx="1018" cy="128" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 150 1018 150" opacity="0.29"/><circle cx="1018" cy="150" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 172 1018 172" opacity="0.29"/><circle cx="1018" cy="172" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 194 1018 194" opacity="0.29"/><circle cx="1018" cy="194" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 216 1018 216" opacity="1"/><circle cx="1018" cy="216" r="6" fill="#f9b555" /><path d="M702 150 C795 150 826 238 1018 238" opacity="0.29"/><circle cx="1018" cy="238" r="3" fill="#0c1420" /><path d="M702 150 C795 150 826 260 1018 260" opacity="0.29"/><circle cx="1018" cy="260" r="3" fill="#0c1420" /><circle cx="702" cy="150" r="11" fill="#0c1420" /><circle cx="1018" cy="84" r="14" fill="none" /><path d="M1046 84 l5 5 11 -13" /><circle cx="1018" cy="216" r="14" fill="none" /><path d="M1046 216 l5 5 11 -13" /></g></svg>
